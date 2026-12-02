@@ -43,13 +43,25 @@
 
 Prentice is designed to perform its work locally. It does not require an external API, an online account, or an AI service for its core functionality.
 
-### Platforms
-
-Prentice is designed for Windows, Linux, and macOS.
-
 ### Downloads
 
-Visit [GitHub Releases](https://github.com/eternalhocry/Prentice/releases) to find published builds. Available packages and platform support are described in each release.
+<p align="center">
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-Windows-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-macOS-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+</p>
+
+Choose your operating system from the release assets:
+
+| Platform | Package | Architecture |
+|:--|:--|:--|
+| **Windows** | Executable installer / application (.exe) | x64 |
+| **Linux** | Debian package (.deb) | AMD64 / x86_64 |
+| **macOS** | Native application build | Apple Silicon (ARM64) and Intel (x86_64) |
+
+All published builds are available on the **[Prentice Releases page](https://github.com/eternalhocry/Prentice/releases)**. Open the latest release and select the asset that matches your operating system and processor.
+
+> **Note:** The platform buttons lead to the Releases page. Direct per-file download links will be added once the release assets are published with their final filenames.
 
 ### Links
 
@@ -82,13 +94,25 @@ Visit [GitHub Releases](https://github.com/eternalhocry/Prentice/releases) to fi
 
 Prentice işlemlerini yerel bilgisayarda gerçekleştirecek şekilde tasarlanmıştır. Temel işlevleri için harici API, çevrimiçi hesap veya yapay zekâ servisi gerektirmez.
 
-### Desteklenen platformlar
-
-Prentice; Windows, Linux ve macOS için tasarlanmıştır.
-
 ### İndirmeler
 
-Yayımlanan sürümleri ve kurulum paketlerini [GitHub Releases](https://github.com/eternalhocry/Prentice/releases) sayfasından inceleyebilirsiniz. Her sürümün açıklamasında desteklenen platformlar ve paket bilgileri yer alır.
+<p align="center">
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-Windows-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Windows için indir"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Linux için indir"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-macOS-555555?style=for-the-badge&logo=apple&logoColor=white" alt="macOS için indir"></a>
+</p>
+
+İşletim sisteminize uygun paketi sürüm dosyaları arasından seçin:
+
+| Platform | Paket | Mimari |
+|:--|:--|:--|
+| **Windows** | Çalıştırılabilir kurulum / uygulama (.exe) | x64 |
+| **Linux** | Debian paketi (.deb) | AMD64 / x86_64 |
+| **macOS** | Yerel uygulama derlemesi | Apple Silicon (ARM64) ve Intel (x86_64) |
+
+Yayımlanan tüm sürümlere **[Prentice Releases sayfasından](https://github.com/eternalhocry/Prentice/releases)** ulaşabilirsiniz. En son sürümü açın ve işletim sisteminize ve işlemcinize uygun dosyayı seçin.
+
+> **Not:** Platform düğmeleri Releases sayfasına yönlendirir. Sürüme ait dosyalar son adlarıyla yayımlandığında doğrudan dosya indirme bağlantıları ayrıca eklenebilir.
 
 ### Bağlantılar
 

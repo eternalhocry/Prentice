@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://prentice-website.netlify.app/" target="_blank" rel="noopener noreferrer">Official Website</a> ·
   <a href="https://github.com/eternalhocry/Prentice/releases/latest">Download</a> ·
   <a href="#english">English</a> ·
   <a href="#türkçe">Türkçe</a> ·
@@ -64,6 +65,7 @@ Each button downloads its corresponding release asset directly. Choose the macOS
 
 ### Links
 
+- [Official website](https://prentice-website.netlify.app/)
 - [GitHub repository](https://github.com/eternalhocry/Prentice)
 - [Downloads and release notes](https://github.com/eternalhocry/Prentice/releases)
 - [Report a bug or request a feature](https://github.com/eternalhocry/Prentice/issues)
@@ -114,6 +116,7 @@ Her düğme ilgili sürüm dosyasını doğrudan indirir. macOS için Mac'inizin
 
 ### Bağlantılar
 
+- [Resmî web sitesi](https://prentice-website.netlify.app/)
 - [GitHub deposu](https://github.com/eternalhocry/Prentice)
 - [İndirmeler ve sürüm notları](https://github.com/eternalhocry/Prentice/releases)
 - [Hata bildir / özellik öner](https://github.com/eternalhocry/Prentice/issues)

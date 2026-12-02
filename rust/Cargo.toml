@@ -1,0 +1,9 @@
+[package]
+name = "prentice-rust-core"
+version = "0.1.0"
+edition = "2021"
+description = "Optional local scanner for Prentice"
+
+[[bin]]
+name = "prentice-rust-core"
+path = "src/main.rs"

@@ -46,22 +46,21 @@ Prentice is designed to perform its work locally. It does not require an externa
 ### Downloads
 
 <p align="center">
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-Windows-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux"></a>
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/Download-macOS-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.exe"><img src="https://img.shields.io/badge/Download-Windows%20(.exe)-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows installer"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice_0.2.0_amd64.deb"><img src="https://img.shields.io/badge/Download-Linux%20(.deb)-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download Linux package"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-arm64.zip"><img src="https://img.shields.io/badge/macOS-Apple%20Silicon-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-x64.zip"><img src="https://img.shields.io/badge/macOS-Intel-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel"></a>
 </p>
 
-Choose your operating system from the release assets:
-
-| Platform | Package | Architecture |
+| Platform | Direct download | Architecture |
 |:--|:--|:--|
-| **Windows** | Executable installer / application (.exe) | x64 |
-| **Linux** | Debian package (.deb) | AMD64 / x86_64 |
-| **macOS** | Native application build | Apple Silicon (ARM64) and Intel (x86_64) |
+| **Windows** | [Installer (.exe)](https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.exe) · [Portable (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.zip) | x64 |
+| **Linux** | [Debian package (.deb)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice_0.2.0_amd64.deb) · [Build archive (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice-linux-amd64.zip) | AMD64 / x86_64 |
+| **macOS** | [Apple Silicon (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-arm64.zip) · [Intel (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-x64.zip) | ARM64 / x86_64 |
 
-All published builds are available on the **[Prentice Releases page](https://github.com/eternalhocry/Prentice/releases)**. Open the latest release and select the asset that matches your operating system and processor.
-
-> **Note:** The platform buttons lead to the Releases page. Direct per-file download links will be added once the release assets are published with their final filenames.
+Each button downloads its corresponding release asset directly. Choose the macOS build that matches your Mac's processor.
 
 ### Links
 
@@ -97,22 +96,21 @@ Prentice işlemlerini yerel bilgisayarda gerçekleştirecek şekilde tasarlanmı
 ### İndirmeler
 
 <p align="center">
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-Windows-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Windows için indir"></a>
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Linux için indir"></a>
-  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/badge/İndir-macOS-555555?style=for-the-badge&logo=apple&logoColor=white" alt="macOS için indir"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.exe"><img src="https://img.shields.io/badge/İndir-Windows%20(.exe)-2878D0?style=for-the-badge&logo=windows&logoColor=white" alt="Windows kurulumunu indir"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice_0.2.0_amd64.deb"><img src="https://img.shields.io/badge/İndir-Linux%20(.deb)-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Linux paketini indir"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-arm64.zip"><img src="https://img.shields.io/badge/macOS-Apple%20Silicon-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Silicon için indir"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-x64.zip"><img src="https://img.shields.io/badge/macOS-Intel-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Intel Mac için indir"></a>
 </p>
 
-İşletim sisteminize uygun paketi sürüm dosyaları arasından seçin:
-
-| Platform | Paket | Mimari |
+| Platform | Doğrudan indirme | Mimari |
 |:--|:--|:--|
-| **Windows** | Çalıştırılabilir kurulum / uygulama (.exe) | x64 |
-| **Linux** | Debian paketi (.deb) | AMD64 / x86_64 |
-| **macOS** | Yerel uygulama derlemesi | Apple Silicon (ARM64) ve Intel (x86_64) |
+| **Windows** | [Kurulum (.exe)](https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.exe) · [Taşınabilir (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice/Prentice-0.2.0-windows-x64.zip) | x64 |
+| **Linux** | [Debian paketi (.deb)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice_0.2.0_amd64.deb) · [Derleme arşivi (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_Linux/prentice-linux-amd64.zip) | AMD64 / x86_64 |
+| **macOS** | [Apple Silicon (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-arm64.zip) · [Intel (.zip)](https://github.com/eternalhocry/Prentice/releases/download/Prentice_MacOS/prentice-macos-x64.zip) | ARM64 / x86_64 |
 
-Yayımlanan tüm sürümlere **[Prentice Releases sayfasından](https://github.com/eternalhocry/Prentice/releases)** ulaşabilirsiniz. En son sürümü açın ve işletim sisteminize ve işlemcinize uygun dosyayı seçin.
-
-> **Not:** Platform düğmeleri Releases sayfasına yönlendirir. Sürüme ait dosyalar son adlarıyla yayımlandığında doğrudan dosya indirme bağlantıları ayrıca eklenebilir.
+Her düğme ilgili sürüm dosyasını doğrudan indirir. macOS için Mac'inizin işlemci mimarisine uygun paketi seçin.
 
 ### Bağlantılar
 

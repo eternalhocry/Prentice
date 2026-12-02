@@ -8,10 +8,12 @@
 <p align="center">
   <a href="https://github.com/eternalhocry/Prentice"><img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-5267DF?style=for-the-badge" alt="Platforms"></a>
   <a href="https://github.com/eternalhocry/Prentice"><img src="https://img.shields.io/badge/Mode-Local--first-168B70?style=for-the-badge" alt="Local-first"></a>
+  <a href="https://github.com/eternalhocry/Prentice/releases"><img src="https://img.shields.io/github/v/release/eternalhocry/Prentice?display_name=tag&style=for-the-badge" alt="Latest release"></a>
   <a href="https://github.com/eternalhocry/Prentice/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-See%20LICENSE-687386?style=for-the-badge" alt="License"></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/eternalhocry/Prentice/releases/latest">Download</a> ·
   <a href="#english">English</a> ·
   <a href="#türkçe">Türkçe</a> ·
   <a href="https://github.com/eternalhocry/Prentice/issues">Issues</a>
@@ -45,13 +47,14 @@ Prentice is designed to perform its work locally. It does not require an externa
 
 Prentice is designed for Windows, Linux, and macOS.
 
-### Project status
+### Downloads
 
-The source code is not currently published in this repository. This page describes the project; installation instructions and release downloads will be added when public builds are available.
+Visit [GitHub Releases](https://github.com/eternalhocry/Prentice/releases) to find published builds. Available packages and platform support are described in each release.
 
 ### Links
 
 - [GitHub repository](https://github.com/eternalhocry/Prentice)
+- [Downloads and release notes](https://github.com/eternalhocry/Prentice/releases)
 - [Report a bug or request a feature](https://github.com/eternalhocry/Prentice/issues)
 - [License](https://github.com/eternalhocry/Prentice/blob/main/LICENSE)
 
@@ -83,13 +86,14 @@ Prentice işlemlerini yerel bilgisayarda gerçekleştirecek şekilde tasarlanmı
 
 Prentice; Windows, Linux ve macOS için tasarlanmıştır.
 
-### Proje durumu
+### İndirmeler
 
-Kaynak kodları şu anda bu depoda yayımlanmamıştır. Bu sayfa projeyi tanıtır. Herkese açık kurulum yönergeleri ve sürüm indirmeleri yayımlandığında buraya eklenecektir.
+Yayımlanan sürümleri ve kurulum paketlerini [GitHub Releases](https://github.com/eternalhocry/Prentice/releases) sayfasından inceleyebilirsiniz. Her sürümün açıklamasında desteklenen platformlar ve paket bilgileri yer alır.
 
 ### Bağlantılar
 
 - [GitHub deposu](https://github.com/eternalhocry/Prentice)
+- [İndirmeler ve sürüm notları](https://github.com/eternalhocry/Prentice/releases)
 - [Hata bildir / özellik öner](https://github.com/eternalhocry/Prentice/issues)
 - [Lisans](https://github.com/eternalhocry/Prentice/blob/main/LICENSE)
 
